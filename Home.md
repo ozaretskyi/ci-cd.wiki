@@ -13,6 +13,6 @@ This project is a Personal Development task. Main goals are to learn CI/CD and o
 ### Additional tasks:
 1. Bring up local Virtual Box VMs with Vagrant
 
-Servers are need to be installed and provisioned:
+### Servers are need to be installed and provisioned:
 1. Jenkins + artifactory plugin
 2. Zabbix monitoring server
